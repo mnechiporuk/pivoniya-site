@@ -1,0 +1,138 @@
+/* 1. Перевизначення глобальних змінних Bootstrap */
+:root {
+    --bs-body-bg: #FDF8F5;
+    --bs-body-color: #2E2A27;
+    --bs-body-font-family: 'Inter', Arial, sans-serif;
+    --bs-secondary-color: #8A7F78;
+    --bs-border-radius: 10px;
+    --bs-primary: #C2185B;
+    --bs-primary-rgb: 194, 24, 91;
+    --bs-btn-bg: #C2185B;
+    --bs-btn-border-color: #C2185B;
+    --bs-btn-hover-bg: #A1144B;
+    --bs-btn-hover-border-color: #A1144B;
+    --bs-btn-active-bg: #A1144B;
+    --bs-btn-active-border-color: #A1144B;
+    --color-accent: #C2185B;
+    --color-soft: #F4D7DF;
+    --color-muted: #8A7F78;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+/* 2. Налаштування шрифтів */
+h1, h2, h3, .navbar-brand {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+}
+
+/* 3. Кастомні утилітарні класи та акценти */
+.bg-soft {
+    background-color: var(--color-soft) !important;
+}
+
+.text-accent {
+    color: var(--color-accent) !important;
+}
+
+.hero-box {
+    background-color: var(--color-soft);
+    border-radius: 10px;
+}
+
+.hero-kicker,
+.price-text {
+    color: var(--color-accent);
+}
+
+/* 4. Картки та фотографії */
+.card {
+    background-color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(46, 42, 39, 0.1) !important;
+    }
+
+.card-photo {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+/* 5. Стилізація кнопок і чекбокса */
+.btn-primary,
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: #C2185B !important;
+    border-color: #C2185B !important;
+    color: #FFFFFF !important;
+    border-radius: 24px !important;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+    .btn-primary:hover {
+        background-color: #A1144B !important;
+        border-color: #A1144B !important;
+        transform: translateY(-2px);
+    }
+
+.form-check-input:checked {
+    background-color: #C2185B !important;
+    border-color: #C2185B !important;
+}
+
+/* 6. Навігація */
+.navbar .nav-link {
+    color: #2E2A27;
+    font-weight: 600;
+}
+
+    .navbar .nav-link:hover,
+    .navbar .nav-link:focus {
+        color: #C2185B;
+    }
+
+.navbar.bg-dark {
+    background-color: #2E2A27 !important;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    transition: color 0.25s;
+}
+
+    .navbar-dark .navbar-nav .nav-link:hover {
+        color: #F4D7DF;
+    }
+
+/* 7. Форма та підвал */
+.form-card {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(46, 42, 39, 0.05);
+}
+
+.footer-box {
+    background-color: #2E2A27;
+    color: #FFFFFF;
+}
+
+.footer-link {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+    .footer-link:hover {
+        color: #F4D7DF;
+    }

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Квіткова майстерня «Півонія» — свіжі букети з доставкою</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+    <body>
+        <header>
+            <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom py-3">
+                <div class="container">
+                    <a class="navbar-brand fw-bold" href="index.html">Півонія</a>
+                    <button class="navbar-toggler" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#mainMenu"
+                            aria-controls="mainMenu"
+                            aria-expanded="false"
+                            aria-label="Перемкнути навігацію">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="mainMenu">
+                        <ul class="navbar-nav ms-auto gap-lg-3">
+                            <li class="nav-item">
+                                <a class="nav-link" href="#bouquets">Букети</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#flowers">Квіти окремо</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#delivery">Доставка</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#order">Замовлення</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="container my-4 my-lg-5" id="hero">
+                <div class="p-4 p-md-5 rounded-3 text-center hero-box">
+                    <p class="text-uppercase small fw-semibold mb-2 hero-kicker">Квіткова майстерня</p>
+                    <h1 class="display-5 fw-bold mb-3">Свіжі квіти з доставкою за 2 години</h1>
+                    <p class="lead text-muted mb-4 mx-auto" style="max-width: 640px;">
+                        Щоранку готуємо свіжі букети та доставляємо їх по місту.
+                    </p>
+                    <a href="#bouquets" class="btn btn-primary btn-lg px-4">Обрати букет</a>
+                </div>
+            </section>
+
+            <section class="container py-4 py-md-5" id="bouquets">
+                <h2 class="text-center mb-4">Наш каталог</h2>
+                <div class="row g-4" id="flowers">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm">
+                            <img src="images/pivoniya.jpg" class="card-img-top card-photo" alt="Букет «Півонія»">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Букет «Півонія»</h3>
+                                <p class="card-text text-muted">Ніжні рожеві півонії, зібрані вручну, у крафтовому папері зі стрічкою.</p>
+                                <p class="fs-5 fw-semibold mt-auto mb-3 price-text">890 ₴</p>
+                                <a href="#order" class="btn btn-primary w-100">Замовити</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm">
+                            <img src="images/vesna.jpg" class="card-img-top card-photo" alt="Букет «Весна»">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Букет «Весна»</h3>
+                                <p class="card-text text-muted">Яскраві тюльпани, які приносять тепло та радість у будь-який день.</p>
+                                <p class="fs-5 fw-semibold mt-auto mb-3 price-text">650 ₴</p>
+                                <a href="#order" class="btn btn-primary w-100">Замовити</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm">
+                            <img src="images/klasyka.jpg" class="card-img-top card-photo" alt="Букет «Класика»">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Букет «Класика»</h3>
+                                <p class="card-text text-muted">Червоні троянди зі свіжою зеленню — безпрограшний варіант для важливої події.</p>
+                                <p class="fs-5 fw-semibold mt-auto mb-3 price-text">1200 ₴</p>
+                                <a href="#order" class="btn btn-primary w-100">Замовити</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm">
+                            <img src="images/pivoniyi-1.jpg" class="card-img-top card-photo" alt="Півонії, 1 шт.">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Півонії, 1 шт.</h3>
+                                <p class="card-text text-muted">Окрема гілочка півонії на довгому стеблі для власного букета.</p>
+                                <p class="fs-5 fw-semibold mt-auto mb-3 price-text">120 ₴ / шт.</p>
+                                <a href="#order" class="btn btn-primary w-100">Замовити</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm">
+                            <img src="images/troyandy-1.jpg" class="card-img-top card-photo" alt="Троянди, 1 шт.">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Троянди, 1 шт.</h3>
+                                <p class="card-text text-muted">Червона троянда на міцному стеблі. Обирайте потрібну кількість.</p>
+                                <p class="fs-5 fw-semibold mt-auto mb-3 price-text">95 ₴ / шт.</p>
+                                <a href="#order" class="btn btn-primary w-100">Замовити</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm">
+                            <img src="images/zelen.jpg" class="card-img-top card-photo" alt="Декоративна зелень">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Декоративна зелень</h3>
+                                <p class="card-text text-muted">Евкаліпт або рускус для завершення композиції та об'єму.</p>
+                                <p class="fs-5 fw-semibold mt-auto mb-3 price-text">150 ₴ / пучок</p>
+                                <a href="#order" class="btn btn-primary w-100">Замовити</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="container py-4 py-md-5" id="delivery">
+                <div class="p-4 p-md-5 rounded-3 form-card" id="order">
+                    <h2 class="mb-4">Оформлення замовлення</h2>
+                    <form class="row g-3">
+                        <div class="col-md-6">
+                            <label for="clientName" class="form-label">Ваше ім'я</label>
+                            <input type="text" class="form-control" id="clientName" placeholder="Марія" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="clientPhone" class="form-label">Телефон</label>
+                            <input type="tel" class="form-control" id="clientPhone" placeholder="+38 0XX XXX XX XX" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="itemSelect" class="form-label">Оберіть позицію</label>
+                            <select class="form-select" id="itemSelect">
+                                <option selected>Букет «Півонія» — 890 ₴</option>
+                                <option>Букет «Весна» — 650 ₴</option>
+                                <option>Букет «Класика» — 1200 ₴</option>
+                                <option>Півонії, 1 шт. — 120 ₴</option>
+                                <option>Троянди, 1 шт. — 95 ₴</option>
+                                <option>Декоративна зелень — 150 ₴</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="deliveryType" class="form-label">Спосіб отримання</label>
+                            <select class="form-select" id="deliveryType">
+                                <option selected>Кур'єрська доставка (за 2 години)</option>
+                                <option>Самовивіз із майстерні</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label for="comment" class="form-label">Побажання до замовлення</label>
+                            <textarea class="form-control" id="comment" rows="3" placeholder="Наприклад: додати листівку або доставити до 14:00"></textarea>
+                        </div>
+                        <div class="col-12">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="agreeCheck" required>
+                                <label class="form-check-label" for="agreeCheck">
+                                    Погоджуюся з умовами доставки та обробки даних
+                                </label>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary px-4">Надіслати замовлення</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="py-4 mt-5 footer-box">
+            <div class="container">
+                <div class="row g-3 text-center text-md-start">
+                    <div class="col-md-4">© 2026 Квіткова майстерня «Півонія»</div>
+                    <div class="col-md-4">вул. Хрещатик, 10, Київ</div>
+                    <div class="col-md-4">
+                        <a href="tel:+380440000000" class="footer-link">+38 044 000 00 00</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+    </html>

@@ -1,0 +1,14 @@
+:root {
+    --color-bg: #FDF8F5;
+    --color-text: #2E2A27;
+    --color-accent: #C2185B;
+    --color-muted: #8A7F78;
+    --color-soft: #F4D7DF;
+    --color-white: #FFFFFF;
+    --font-title: 'Playfair Display', Georgia, serif;
+    --font-body: 'Inter', Arial, sans-serif;
+    --container-width: 1200px;
+    --step: 8px;
+    --radius-card: 10px;
+    --radius-button: 24px;
+}
